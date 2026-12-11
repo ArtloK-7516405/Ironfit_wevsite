@@ -1,0 +1,171 @@
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.tabs button {
+  padding: 10px 22px;
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.slider {
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.track {
+  display: flex;
+  width: 400%;
+  transition: transform 0.4s;
+}
+
+.slide {
+  width: 25%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.slide .photo {
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.slide-text h3 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 2px solid #111;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  background: #c6f432;
+  border-color: #c6f432;
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dots button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ccc;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.accordion {
+  max-width: 760px;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 20px 0;
+}
+
+.faq-question {
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.faq-item p {
+  margin: 12px 0 0;
+  color: #555;
+}
+
+.overlay {
+  display: flex;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 36px;
+  background: #fff;
+  border-radius: 24px;
+}
+
+.modal h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.modal input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.cookie {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 90;
+  max-width: 320px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.tabs button.is-active { background: #c6f432; border-color: #c6f432; }
+.dots button.is-active { background: #111; width: 28px; border-radius: 6px; }
+.arrow, .close, .faq-question { background: transparent; }
+.close, .faq-question { border: 0; }
+.faq-question { padding: 0; text-align: left; width: 100%; }

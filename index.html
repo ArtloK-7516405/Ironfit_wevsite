@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IRONFIT — спортзал</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap header-row">
+    <div class="logo">IRON<span>FIT</span></div>
+
+    <button type="button" class="menu-button" aria-label="Меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    <nav id="main-nav" aria-label="Основная навигация">
+      <div class="directions-dropdown">
+        <button type="button" class="directions-toggle" aria-expanded="false" aria-controls="directions-menu">Направления <span class="mini-burger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+        <div id="directions-menu" class="directions-menu" hidden>
+          <a href="#directions" data-direction="0">Силовые</a>
+          <a href="#directions" data-direction="1">Кардио</a>
+          <a href="#directions" data-direction="2">Йога</a>
+          <a href="#directions" data-direction="3">Бокс</a>
+        </div>
+      </div>
+      <a href="#coaches">Тренеры</a>
+      <a href="#prices">Цены</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#map">Контакты</a>
+    </nav>
+    <button type="button" class="btn header-cta" data-modal-open>Пробная тренировка</button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Стань <span>сильнее</span> уже в этом месяце</h1>
+    <p>Современный зал 2 000 м², опытные тренеры и доступ круглосуточно. Первая тренировка — бесплатно.</p>
+    <button type="button" class="btn" data-modal-open>Записаться бесплатно</button>
+  </div>
+</div>
+
+<section id="directions">
+  <div class="wrap">
+    <h2>Наши направления</h2>
+
+    <div class="tabs">
+      <button type="button" data-tab="1">Силовые</button>
+      <button type="button" data-tab="2">Кардио</button>
+      <button type="button" data-tab="3">Йога</button>
+      <button type="button" data-tab="4">Бокс</button>
+    </div>
+
+    <div class="panels">
+      <div class="panel">
+        <div class="card">
+          <h3>Силовой тренинг</h3>
+          <p>Свободные веса, рамы и тренажёры.</p>
+          <ul><li>12 силовых рам</li><li>Гантели до 60 кг</li><li>Зона функционального тренинга</li></ul>
+        </div>
+        <img class="photo" src="images/directions/strength.jpg" alt="Силовые тренажёры в зале">
+      </div>
+
+      <div class="panel" hidden>
+        <div class="card">
+          <h3>Кардиозона</h3>
+          <p>Беговые дорожки, эллипсы и велотренажёры.</p>
+          <ul><li>25 тренажёров</li><li>Групповые HIIT</li><li>Пульсовые зоны на экране</li></ul>
+        </div>
+        <img class="photo" src="images/directions/cardio.jpg" alt="Беговая тренировка на дорожке">
+      </div>
+
+      <div class="panel" hidden>
+        <div class="card">
+          <h3>Йога и стретчинг</h3>
+          <p>Занятия для гибкости, осанки и восстановления.</p>
+          <ul><li>Хатха и виньяса</li><li>Группы до 12 человек</li><li>Утренние и вечерние классы</li></ul>
+        </div>
+        <img class="photo" src="images/directions/yoga.jpg" alt="Групповое занятие йогой">
+      </div>
+
+      <div class="panel" hidden>
+        <div class="card">
+          <h3>Бокс</h3>
+          <p>Техника, спарринги и общая подготовка.</p>
+          <ul><li>Ринг и 10 мешков</li><li>Группы для новичков</li><li>Персональные раунды</li></ul>
+        </div>
+        <img class="photo" src="images/directions/boxing.jpg" alt="Боксёрская тренировка с мешком">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coaches" class="light-block">
+  <div class="wrap">
+    <h2>Наши тренеры</h2>
+
+    <div class="slider">
+      <div class="track">
+        <div class="slide">
+          <img class="photo" src="images/coaches/alexey.jpg" alt="">
+          <div class="slide-text"><h3>Алексей Кузнецов</h3><p>Силовой тренинг, 9 лет опыта</p></div>
+        </div>
+        <div class="slide">
+          <img class="photo" src="images/coaches/maria.jpg" alt="">
+          <div class="slide-text"><h3>Мария Соколова</h3><p>Кардио и HIIT, 7 лет опыта</p></div>
+        </div>
+        <div class="slide">
+          <img class="photo" src="images/coaches/irina-yoga.jpg" alt="">
+          <div class="slide-text"><h3>Ирина Попова</h3><p>Йога, 11 лет опыта</p></div>
+        </div>
+        <div class="slide">
+          <img class="photo" src="images/coaches/dmitry.jpg" alt="">
+          <div class="slide-text"><h3>Дмитрий Волков</h3><p>Бокс, кандидат в мастера спорта</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="prev"><button type="button" class="arrow" aria-label="Предыдущий тренер">←</button></div>
+
+      <div class="dots">
+        <button type="button" data-slide="1" aria-label="Тренер 1"></button>
+        <button type="button" data-slide="2" aria-label="Тренер 2"></button>
+        <button type="button" data-slide="3" aria-label="Тренер 3"></button>
+        <button type="button" data-slide="4" aria-label="Тренер 4"></button>
+      </div>
+
+      <div class="next"><button type="button" class="arrow" aria-label="Следующий тренер">→</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <h2>Абонементы и цены</h2>
+    <div class="plans">
+      <div class="card">
+        <h3>Базовый</h3>
+        <div class="price">2 900 ₽</div>
+        <ul><li>Зал с 7:00 до 17:00</li><li>Раздевалка и душ</li></ul>
+        <button type="button" class="btn outline" data-modal-open>Выбрать</button>
+      </div>
+      <div class="card hot">
+        <h3>Безлимит</h3>
+        <div class="price">4 500 ₽</div>
+        <ul><li>Зал 24/7</li><li>Все групповые занятия</li><li>2 персональные тренировки</li></ul>
+        <button type="button" class="btn" data-modal-open>Выбрать</button>
+      </div>
+      <div class="card">
+        <h3>Семейный</h3>
+        <div class="price">7 900 ₽</div>
+        <ul><li>Для двоих</li><li>Зал 24/7</li><li>Скидка на детский клуб</li></ul>
+        <button type="button" class="btn outline" data-modal-open>Выбрать</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="light-block">
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <div class="accordion">
+      <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Нужна ли подготовка для начала?</button><p hidden>Нет. На первой тренировке тренер оценит уровень и составит программу.</p></div>
+      <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Можно ли заморозить абонемент?</button><p hidden>Да, до 30 дней в год по заявлению на ресепшене.</p></div>
+      <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Что взять с собой?</button><p hidden>Сменную обувь, форму и полотенце. Полотенца можно взять напрокат.</p></div>
+      <div class="faq-item"><button type="button" class="faq-question" aria-expanded="false">Есть ли парковка?</button><p hidden>Бесплатная парковка на 80 мест для участников клуба.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <div class="wrap">
+    <h2>Как нас найти</h2>
+    <div class="map-row">
+      <div class="card address">
+        <h3>Адрес</h3>
+        <p>ул. Спортивная, 12</p>
+        <p>Метро «Спортивная», 5 минут пешком</p>
+        <h3>Часы работы</h3>
+        <p>Круглосуточно, без выходных</p>
+        <h3>Телефон</h3>
+        <p>+7 (495) 000-00-00</p>
+        <a class="btn" href="https://www.openstreetmap.org/?mlat=55.76&mlon=37.62#map=16/55.76/37.62" target="_blank">Построить маршрут</a>
+      </div>
+      <iframe class="map" src="https://www.openstreetmap.org/export/embed.html?bbox=37.60%2C55.75%2C37.64%2C55.77&layer=mapnik&marker=55.76%2C37.62" title="Карта"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© 2026 IRONFIT</span>
+    <span>ул. Спортивная, 12</span>
+  </div>
+</footer>
+
+<div class="overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button type="button" class="close" data-modal-close>×</button>
+    <h3 id="modal-title">Пробная тренировка</h3>
+    <p>Оставьте контакты, и мы перезвоним в течение часа.</p>
+    <input type="text" placeholder="Ваше имя">
+    <input type="tel" placeholder="Телефон">
+    <button type="button" class="btn full" data-modal-submit>Отправить заявку</button>
+  </div>
+</div>
+
+<div class="cookie">
+  <p>Мы используем файлы cookie, чтобы сайт работал лучше.</p>
+  <button type="button" class="btn small" data-cookie-close>Принять</button>
+  <button type="button" class="btn small outline" data-cookie-close>Отклонить</button>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
